@@ -15,7 +15,7 @@ I'm looking for a full-time job in software engineering, machine learning or dat
 | SweetCrete research | Machine learning models that predict concrete compressive strength (best test R² 0.885). Presented at the Red Rock Data Science Conference and ICUR. | Python, scikit-learn |
 | Freeze-thaw test chamber | A low-cost chamber for testing concrete, run by an Arduino with temperature sensors, PID control and SD-card logging. Parts cost about $160-330. Store-bought ones cost around $35,000. | Arduino, C++ |
 | Interest rate prediction | XGBoost model on an insurance company's data, R² 0.87. | Python, XGBoost |
-| B-tree animations (capstone) | I led a three-person team that added to a tool showing how B-trees and B+ trees work, step by step. | Python |
+| [B-tree visualizer (capstone)](https://github.com/PraveshAryal03/BTree-Annotated-Visualization) | Teaching app that walks through every step of insert, delete and search on B-trees, B+ trees and B* trees, with a plain-English reason for each step. I was the team's director. We moved the old C# app to Python, and I set up testing on Windows and macOS and packaged the v1.0.0 release. | Python, PySide6 (Qt), pytest |
 
 ## Skills
 
